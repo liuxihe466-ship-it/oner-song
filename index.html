@@ -53,19 +53,27 @@
 #scene.narrow-gallery .wall-photo:nth-child(8){left:65%}
 #scene.narrow-gallery .wall-photo:nth-child(9){left:89%}
 .narrow-gallery .wall-photo{--print-scale:.62}
+
+.out:not(.returning) .wall-photo{pointer-events:auto;cursor:zoom-in}
+.wall-photo::after{pointer-events:none}
+.wall-photo:hover,.wall-photo:focus-visible{z-index:1;filter:brightness(1.1)}
+#photo-viewer{width:fit-content;max-width:calc(100vw - 32px);max-height:calc(100dvh - 32px);padding:0;border:0;background:#201b20;color:#fff;box-shadow:0 20px 70px #0009;overflow:visible}
+#photo-viewer::backdrop{background:#16121be0}
+#photo-viewer img{width:auto;height:auto;max-width:calc(100vw - 32px);max-height:calc(100dvh - 32px);object-fit:contain}
+#photo-close{position:absolute;top:8px;right:8px;width:38px;height:38px;border:1px solid #fff8;border-radius:50%;background:#17181cdd;color:white;font-size:25px;line-height:1}
 </style>
 <main id="scene" aria-label="Record Wall"><section id="wall" aria-label="Music interface">
 <div class="wall-texture" aria-hidden="true"></div>
-<div class="wall-gallery" aria-hidden="true">
-  <figure class="wall-photo tape" style="--x:7%;--y:135px;--w:102px;--angle:-6deg"><img src="media/wall-1.jpg" alt="" decoding="async"></figure>
-  <figure class="wall-photo print" style="--x:26%;--y:132px;--w:88px;--angle:5deg"><img src="media/wall-2.jpg" alt="" decoding="async"></figure>
-  <figure class="wall-photo frame" style="--x:47%;--y:133px;--w:104px;--angle:-4deg"><img src="media/wall-3.jpg" alt="" decoding="async"></figure>
-  <figure class="wall-photo print" style="--x:67%;--y:122px;--w:160px;--angle:3deg"><img src="media/wall-4.jpg" alt="" decoding="async"></figure>
-  <figure class="wall-photo tape" style="--x:91%;--y:136px;--w:99px;--angle:5deg"><img src="media/wall-5.jpg" alt="" decoding="async"></figure>
-  <figure class="wall-photo print" style="--x:31%;--y:422px;--w:93px;--angle:-5deg"><img src="media/wall-6.jpg" alt="" decoding="async"></figure>
-  <figure class="wall-photo instant" style="--x:10%;--y:406px;--w:137px;--angle:4deg"><img src="media/wall-7.jpg" alt="" decoding="async"></figure>
-  <figure class="wall-photo instant" style="--x:64%;--y:425px;--w:148px;--angle:-3deg"><img src="media/wall-8.jpg" alt="" decoding="async"></figure>
-  <figure class="wall-photo frame" style="--x:88%;--y:407px;--w:91px;--angle:6deg"><img src="media/wall-9.jpg" alt="" decoding="async"></figure>
+<div class="wall-gallery" aria-label="ONER 照片墙">
+  <button type="button" class="wall-photo tape" style="--x:7%;--y:135px;--w:102px;--angle:-6deg" aria-label="放大：ONER 蓝色团体海报" data-photo-title="ONER 蓝色团体海报"><img src="media/wall-1.jpg" alt="" decoding="async"></button>
+  <button type="button" class="wall-photo print" style="--x:26%;--y:132px;--w:88px;--angle:5deg" aria-label="放大：Bow Down 海报" data-photo-title="Bow Down 海报"><img src="media/wall-2.jpg" alt="" decoding="async"></button>
+  <button type="button" class="wall-photo frame" style="--x:47%;--y:133px;--w:104px;--angle:-4deg" aria-label="放大：ONER 舞会合照" data-photo-title="ONER 舞会合照"><img src="media/wall-3.jpg" alt="" decoding="async"></button>
+  <button type="button" class="wall-photo print" style="--x:67%;--y:122px;--w:160px;--angle:3deg" aria-label="放大：ONER 演唱会合照" data-photo-title="ONER 演唱会合照"><img src="media/wall-4.jpg" alt="" decoding="async"></button>
+  <button type="button" class="wall-photo tape" style="--x:91%;--y:136px;--w:99px;--angle:5deg" aria-label="放大：Chill Party 海报" data-photo-title="Chill Party 海报"><img src="media/wall-5.jpg" alt="" decoding="async"></button>
+  <button type="button" class="wall-photo print" style="--x:31%;--y:422px;--w:93px;--angle:-5deg" aria-label="放大：QIN’S FAMILY 黑白海报" data-photo-title="QIN’S FAMILY 黑白海报"><img src="media/wall-6.jpg" alt="" decoding="async"></button>
+  <button type="button" class="wall-photo instant" style="--x:10%;--y:406px;--w:137px;--angle:4deg" aria-label="放大：ONER 白衣拍立得" data-photo-title="ONER 白衣拍立得"><img src="media/wall-7.jpg" alt="" decoding="async"></button>
+  <button type="button" class="wall-photo instant" style="--x:64%;--y:425px;--w:148px;--angle:-3deg" aria-label="放大：ONER 海边拍立得" data-photo-title="ONER 海边拍立得"><img src="media/wall-8.jpg" alt="" decoding="async"></button>
+  <button type="button" class="wall-photo frame" style="--x:88%;--y:407px;--w:91px;--angle:6deg" aria-label="放大：ONER 夏日游园会海报" data-photo-title="ONER 夏日游园会海报"><img src="media/wall-9.jpg" alt="" decoding="async"></button>
 </div>
 <header><div class="identity"><img src="media/cover-0.jpg" alt=""><div><span>ONER</span><small>⇥ &nbsp;Logout</small></div></div><div class="status"><div class="weather"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 7a4 4 0 0 1 7 3m-3-7V1m5 4 2-2m0 7h2M5 19h12a3 3 0 0 0 0-6h-2a5 5 0 0 0-9-1 3.5 3.5 0 0 0-1 7Z"/></svg><div><span>18°C</span><small>Little bit cloudy</small></div></div><div class="clock"><span id="time"></span><small id="date"></small></div><div class="bell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14l-2-3V9a5 5 0 0 0-10 0v5Zm5 3a2 2 0 0 0 4 0"/></svg></div></div></header>
 <div id="toggle" aria-label="View"><button id="wallButton" aria-pressed="true">Wall</button><button id="shelfButton" aria-pressed="false">Shelf</button></div>
@@ -73,32 +81,25 @@
 <div id="deck"></div><div id="details" aria-live="polite"><div id="artist" class="mono"></div><h1 id="title"></h1><div id="meta" class="mono"></div></div>
 <div id="player" inert><div id="thumb"></div><div class="track"><b id="trackAlbum"></b><small id="trackName"></small></div><div class="eq" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i></div><div class="controls"><button id="prev" aria-label="Previous record"></button><button id="play" aria-label="Play record"></button><button id="next" aria-label="Next record"></button></div></div>
 </section><div id="shelf" aria-label="Vinyl shelf"></div></main>
+<dialog id="photo-viewer" aria-label="照片预览">
+  <img id="photo-full" alt="">
+  <button id="photo-close" type="button" aria-label="关闭照片" autofocus>×</button>
+</dialog>
 <script>
 const illustrated = [["万能派对(ONER PARTY)", "ONER", "", "#572638", "", "", "万能派对(ONER PARTY)", "media/cover-1.jpg", null, "media/oner-party.mp3"], ["知（A Letter）", "ONER", "", "#db0e17", "", "", "知（A Letter）", "media/cover-2.jpg", null, "media/a-letter.mp3"], ["朋友(Friend)", "ONER", "", "#d64c46", "", "", "朋友(Friend)", "media/cover-3.jpg", null, "media/friend.mp3"], ["To The Top", "ONER", "", "#9b542a", "", "", "To The Top", "media/cover-4.jpg", null, "media/to-the-top.mp3"], ["memo", "ONER", "", "#b9a184", "", "", "memo", "media/cover-5.jpg", null, "media/memo.mp3"], ["梭哈Showhand", "ONER", "", "#891919", "", "", "梭哈Showhand", "media/cover-6.jpg", null, "media/showhand.mp3"], ["Shmily", "ONER", "", "#557c40", "", "", "Shmily", "media/cover-7.jpg", null, "media/shmily.mp3"], ["心之所向", "ONER", "", "#3583cf", "", "", "心之所向", "media/cover-8.jpg", null, "media/direction.mp3"], ["Shala-Lala", "ONER岳岳", "", "#f14b43", "", "", "Shala-Lala", "media/cover-9.jpg", null, "media/shala-lala.mp3"], ["Bernie (Party Ver.)", "ONER岳岳", "", "#13546d", "", "", "Bernie (Party Ver.)", "media/cover-10.jpg", null, "media/bernie.mp3"], ["靠近", "ONER灵超", "", "#527d89", "", "", "靠近", "media/cover-kaojin.jpg", 4, "media/kaojin.mp3"], ["我想和你", "ONER灵超", "", "#b46277", "", "", "我想和你", "media/cover-woxiangheni.jpg", 1, "media/woxiangheni.mp3"], ["On a Roll (Party Ver.)", "ONER灵超", "", "#383877", "", "", "On a Roll (Party Ver.)", "media/cover-on-a-roll.jpg", 4, "media/on-a-roll.mp3"], ["Vida", "ONER木子洋", "", "#854837", "", "", "Vida", "media/cover-vida.jpg", 2, "media/vida.mp3"], ["Something about you", "ONER岳岳", "", "#4b6770", "", "", "Something about you", "media/cover-something-about-you.jpg", 1, "media/something-about-you.mp3"], ["荒", "ONER岳岳、ONER木子洋", "", "#8b6339", "", "", "荒", "media/cover-huang.jpg", 1, "media/huang.mp3"], ["想念你（Missing You）", "ONER岳岳、ONER灵超", "", "#725178", "", "", "想念你（Missing You）", "media/cover-missing-you.jpg", 1, "media/missing-you.mp3"], ["I'm Kwin (Party Ver.)", "ONER木子洋", "", "#6d648e", "", "", "I'm Kwin (Party Ver.)", "media/cover-im-kwin.jpg", null, "media/im-kwin.mp3"]];
-const shelfOnly = [["爱(L.O.V.E.)", "ONER", "", "#c35670", "", "", "爱(L.O.V.E.)", "media/chill-guide-shelf.jpg", null, "media/love.mp3"], ["红月(Moonlight)", "ONER", "", "#963542", "", "", "红月(Moonlight)", "media/chill-guide-shelf.jpg", null, "media/moonlight.mp3"], ["引擎(Car goes fast)", "ONER", "", "#412947", "", "", "引擎(Car goes fast)", "media/chill-guide-shelf.jpg", null, "media/car-goes-fast.mp3"], ["西(XI)", "ONER、黄龄", "", "#9f535d", "", "", "西(XI)", "media/chill-guide-shelf.jpg", null, "media/xi.mp3"], ["岛屿 (Land)", "ONER", "", "#b52530", "", "", "岛屿 (Land)", "media/red-oner-shelf.jpg", null, "media/land.mp3"], ["蝴蝶 (Butterfly)", "ONER", "", "#d24049", "", "", "蝴蝶 (Butterfly)", "media/red-oner-shelf.jpg", null, "media/butterfly.mp3"], ["黄金精神 (Yellow)", "ONER", "", "#e1b14c", "", "", "黄金精神 (Yellow)", "media/red-oner-shelf.jpg", null, "media/yellow.mp3"], ["怦然心动 (Flip)", "ONER", "", "#9a2442", "", "", "怦然心动 (Flip)", "media/red-oner-shelf.jpg", null, "media/flip.mp3"], ["Revelation", "LING", "", "#344145", "", "", "Revelation", "media/shelf-revelation.jpg", null, "media/revelation.mp3"], ["废物", "TheSeer、X80", "", "#772b32", "", "", "废物", "media/shelf-waste.jpg", null, "media/waste.mp3"], ["末日派对", "TheSeer、X80", "", "#27252a", "", "", "末日派对", "media/shelf-doomsday.jpg", null, "media/doomsday-party.mp3"], ["Celebrate (pt.2)", "ONER", "", "#203b63", "", "", "Celebrate (pt.2)", "media/shelf-celebrate.jpg", null, "media/celebrate-pt2.mp3"], ["比巴啵", "ONER", "", "#aa603b", "", "", "比巴啵", "media/shelf-circus.jpg", null, "media/bibabo.mp3"], ["艳", "ONER", "", "#8f3439", "", "", "艳", "media/shelf-circus.jpg", null, "media/yan.mp3"], ["御兽", "ONER", "", "#6e4d38", "", "", "御兽", "media/shelf-circus.jpg", null, "media/yushou.mp3"]];
-const plain = [["Harbour Lights", "Tessa Quill", "#3d6b8e"], [" Paper Planets", "Moss & Ivory", "#8a9a5b"], [" Good Static", "Rue Calder", "#e08a2e"], [" Lowlands", "The Fennel Club", "#5c4a3d"], [" Undertow", "Mira Sol", "#1f4e5f"], [" Golden Hour Tapes", "Bo Lindqvist", "#d9a441"], [" After the Parade", "June Okafor", "#b23a48"], [" Small Engines", "Pilot Year", "#6c757d"], [" Velvet Static", "Anouk Vey", "#6a3d9a"], [" Northern Rooms", "Hollis Park", "#3a5a40"], [" Saltwater Hymns", "Dune Choir", "#7fb7be"], [" Plain Language", "Ada Brandt", "#e9e2d0"], [" Long Division", "Kestrel Hours", "#c1440e"], [" Second Light", "Yuki Marrow", "#f0a6ca"], [" Night Buses", "Tom Ferrant", "#14213d"], [" Green Room", "Sunday Static", "#2a9d8f"], [" Loose Change", "Petra Vale", "#9c6644"], [" Halfway Houses", "The Quiet Sea", "#577590"], [" Tangerine Sky", "Lola Beck", "#f3722c"], [" Open Windows", "Arlo Senn", "#a7c957"], [" Minor Planets", "Odd Numbers", "#4a4e69"], [" Paper Tigers", "Ines Roux", "#e63946"], [" Slow Dissolve", "Hana Whit", "#cdb4db"], [" Bright Corners", "Field Day", "#ffb703"], [" Cold Harbour", "Elias Rook", "#264653"], [" Sugar Glass", "Mono Lake", "#ff8fab"], [" The Long Way", "Cass Arden", "#606c38"], [" Quiet Riot Act", "Vera Lune", "#22223b"], [" Tin Roof", "Delta Fold", "#bc6c25"], [" Swimmers", "Oslo Fern", "#48cae4"], [" Homecoming", "Nell Travers", "#7f5539"], [" Parallels", "Atlas Minor", "#e5e5e5"]];
+const shelfOnly = [["爱(L.O.V.E.)", "ONER", "", "#c35670", "", "", "爱(L.O.V.E.)", "media/chill-guide-shelf.jpg", null, "media/love.mp3"], ["红月(Moonlight)", "ONER", "", "#963542", "", "", "红月(Moonlight)", "media/chill-guide-shelf.jpg", null, "media/moonlight.mp3"], ["引擎(Car goes fast)", "ONER", "", "#412947", "", "", "引擎(Car goes fast)", "media/chill-guide-shelf.jpg", null, "media/car-goes-fast.mp3"], ["西(XI)", "ONER、黄龄", "", "#9f535d", "", "", "西(XI)", "media/chill-guide-shelf.jpg", null, "media/xi.mp3"], ["岛屿 (Land)", "ONER", "", "#b52530", "", "", "岛屿 (Land)", "media/red-oner-shelf.jpg", null, "media/land.mp3"], ["蝴蝶 (Butterfly)", "ONER", "", "#d24049", "", "", "蝴蝶 (Butterfly)", "media/red-oner-shelf.jpg", null, "media/butterfly.mp3"], ["黄金精神 (Yellow)", "ONER", "", "#e1b14c", "", "", "黄金精神 (Yellow)", "media/red-oner-shelf.jpg", null, "media/yellow.mp3"], ["怦然心动 (Flip)", "ONER", "", "#9a2442", "", "", "怦然心动 (Flip)", "media/red-oner-shelf.jpg", null, "media/flip.mp3"], ["Revelation", "LING", "", "#344145", "", "", "Revelation", "media/shelf-revelation.jpg", null, "media/revelation.mp3"], ["废物", "TheSeer、X80", "", "#772b32", "", "", "废物", "media/shelf-waste.jpg", null, "media/waste.mp3"], ["末日派对", "TheSeer、X80", "", "#27252a", "", "", "末日派对", "media/shelf-doomsday.jpg", null, "media/doomsday-party.mp3"], ["Celebrate (pt.2)", "ONER", "", "#203b63", "", "", "Celebrate (pt.2)", "media/shelf-celebrate.jpg", null, "media/celebrate-pt2.mp3"], ["比巴啵", "ONER", "", "#aa603b", "", "", "比巴啵", "media/shelf-circus.jpg", null, "media/bibabo.mp3"], ["艳", "ONER", "", "#8f3439", "", "", "艳", "media/shelf-circus.jpg", null, "media/yan.mp3"], ["御兽", "ONER", "", "#6e4d38", "", "", "御兽", "media/shelf-circus.jpg", null, "media/yushou.mp3"], ["Review旧爱", "ONER", "", "#57423b", "", "", "Review旧爱", "media/shelf-review.jpg", null, "media/review.mp3"], ["梦", "ONER", "", "#fa5969", "", "", "梦", "media/shelf-dream.jpg", null, "media/dream.mp3"], ["Mi Amor", "ONER", "", "#466773", "", "", "Mi Amor", "media/shelf-mi-amor.jpg", null, "media/mi-amor.mp3"], ["Monkey", "ONER", "", "#554132", "", "", "Monkey", "media/shelf-monkey.jpg", null, "media/monkey.mp3"], ["超级万能人之歌", "ONER", "", "#4269b5", "", "", "超级万能人之歌", "media/shelf-super-oner.jpg", null, "media/super-oner.mp3"], ["Gamer", "ONER", "", "#9c2026", "", "", "Gamer", "media/shelf-gamer.jpg", null, "media/gamer.mp3"], ["造乐者(Producer)", "ONER", "", "#883750", "", "", "造乐者(Producer)", "media/shelf-producer.jpg", null, "media/producer.mp3"], ["So What", "宇宙使者", "", "#e52250", "", "", "So What", "media/shelf-so-what.jpg", null, "media/so-what.mp3"], ["盗DAO (Explicit)", "ONER", "", "#da1b1d", "", "", "盗DAO (Explicit)", "media/shelf-dao.jpg", null, "media/dao.mp3"], ["大貔貅", "ONER、宋木子", "", "#ba3631", "", "", "大貔貅", "media/shelf-pixiu.jpg", null, "media/pixiu.mp3"], ["勿扰(Don't text me)", "ONER", "", "#69334f", "", "", "勿扰(Don't text me)", "media/shelf-dont-text-me.jpg", null, "media/dont-text-me.mp3"]];
+const playlist = [...illustrated, ...shelfOnly];
 const albums = [];
-let plainIndex = 0;
-const fillerCount = 44 - illustrated.length;
+let shelfIndex = 0;
 for (const [index, album] of illustrated.entries()) {
   albums.push(album);
-  const end = Math.floor((index + 1) * fillerCount / illustrated.length);
-  while (plainIndex < end) {
-    const [title, artist, color] = plain[plainIndex];
-    albums.push([title.trim(), artist, 1998 + plainIndex, color, ['VG+', 'NM', 'VG', 'M'][plainIndex % 4], 14 + plainIndex * 7 % 23, 'Side A · Track 1', null, plainIndex % 5]);
-    plainIndex++;
-  }
+  const end = Math.floor((index + 1) * shelfOnly.length / illustrated.length);
+  while (shelfIndex < end) albums.push(shelfOnly[shelfIndex++]);
 }
-// Keep the shelf at 44 spines and place the new tracks near the center on narrow screens.
-let shelfTrackIndex = 0;
-for (let index = 8; index < 36 && shelfTrackIndex < shelfOnly.length; index++) {
-  if (!albums[index][9]) albums[index] = shelfOnly[shelfTrackIndex++];
-}
-const playlist = [...illustrated, ...shelfOnly];
 const $ = id => document.getElementById(id);
 const scene = $('scene'), wall = $('wall'), row = $('row'), shelf = $('shelf'), carousel = $('carousel'), deck = $('deck');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-let scale = 1, focused = 5, current = null, returning = false, visible = [], transition = 0, fold;
+let scale = 1, focused = 5, current = null, returning = false, transition = 0, fold;
 const wrap = (index, length) => (index % length + length) % length;
 const icon = (path) => '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + path + '"/></svg>';
 $('prev').innerHTML = icon('M5 5h2v14H5zm14 0L8 12l11 7z');
@@ -173,7 +174,6 @@ function layout() {
   const shelfLeft = Math.max(420,edge+8), shelfRight = Math.min(1226,1600-edge-8);
   const count = Math.max(0,Math.min(44,Math.floor((shelfRight-shelfLeft+.9)/18.3)));
   const start = Math.round((44-count)/2);
-  visible = albums.slice(start,start+count);
   shelf.style.left = (shelfLeft+Math.max(0,(shelfRight-shelfLeft-count*18.3+.9)/2))+'px';
   spines.forEach((spine,i) => spine.hidden = i<start || i>=start+count);
 }
@@ -268,9 +268,8 @@ function putBack() {
 }
 function step(direction) {
   if (current && !returning) {
-    if (!visible.length) return;
-    const index = visible.indexOf(current);
-    pull(visible[wrap(index < 0 ? (direction>0 ? 0 : -1) : index+direction,visible.length)]);
+    const index = albums.indexOf(current);
+    pull(albums[wrap(index + direction, albums.length)], playing);
   } else if (!returning) setFocus(focused+direction);
 }
 $('wallButton').onclick = putBack;
@@ -305,7 +304,22 @@ carousel.addEventListener('wheel',event => {
   if (now-lastWheel>180 && delta) step(Math.sign(delta));
   lastWheel = now;
 },{passive:false});
+const photoViewer = $('photo-viewer');
+const fullPhoto = $('photo-full');
+document.querySelectorAll('.wall-photo').forEach(button => {
+  button.addEventListener('click', () => {
+    if (!current || returning) return;
+    fullPhoto.src = button.querySelector('img').src;
+    fullPhoto.alt = button.dataset.photoTitle;
+    photoViewer.showModal();
+  });
+});
+$('photo-close').onclick = () => photoViewer.close();
+photoViewer.addEventListener('click', event => {
+  if (event.target === photoViewer) photoViewer.close();
+});
 document.addEventListener('keydown',event => {
+  if (photoViewer.open) return;
   if (event.key === 'Escape') putBack();
   if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
     event.preventDefault();
